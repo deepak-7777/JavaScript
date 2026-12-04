@@ -13,7 +13,7 @@ The purpose of this project is to practice JavaScript fundamentals and learn how
 ## 🚀 Topics Covered
 
 * Variables & Data Types
-* Operators
+* Operators 
 * Conditional Statements
 * Loops
 * Functions
